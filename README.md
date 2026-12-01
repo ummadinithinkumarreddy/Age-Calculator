@@ -26,7 +26,7 @@ age-calculator/
 2. Open `index.html` in any web browser
 
 ## Live Demo
-[Add your live demo link here]
+https://ummadinithinkumarreddy.github.io/Age-Calculator/
 
 ## Author
 Ummadi Nithin Kumar Reddy
