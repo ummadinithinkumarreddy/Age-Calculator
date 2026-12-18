@@ -29,4 +29,4 @@ age-calculator/
 https://ummadinithinkumarreddy.github.io/Age-Calculator/
 
 ## Author
-Ummadi Nithin Kumar Reddy.
+Ummadi Nithin Kumar Reddy
