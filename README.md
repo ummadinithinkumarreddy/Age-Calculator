@@ -28,5 +28,5 @@ age-calculator/
 ## Live Demo
 https://ummadinithinkumarreddy.github.io/Age-Calculator/
 
-## Author.
+## Author
 Ummadi Nithin Kumar Reddy
